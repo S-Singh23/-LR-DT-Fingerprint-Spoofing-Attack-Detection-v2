@@ -1,0 +1,34 @@
+Fingerprint Spoof Detection
+Description
+
+This project uses machine learning to classify fingerprints as real or spoof.
+Two models are compared:
+
+Logistic Regression
+
+Decision Tree
+
+Dataset
+
+The dataset is not included.
+Update the file path in the code before running:
+
+df = pd.read_csv("ENTER_FILE_LOCATION_HERE")
+
+How It Works
+
+Splits data into training and testing sets
+
+Scales features using StandardScaler
+
+Trains Logistic Regression and Decision Tree models
+
+Evaluates performance using accuracy and other metrics
+
+Requirements
+
+Python 3
+
+pandas
+
+scikit-learn
